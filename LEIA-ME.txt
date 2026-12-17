@@ -1,0 +1,20 @@
+GYM PACE — PROTÓTIPO PWA
+
+Conteúdo:
+- index.html: interface e lógica do timer
+- manifest.webmanifest: metadados para instalação na tela inicial
+- sw.js: cache básico para abrir offline após a primeira visita
+
+IMPORTANTE PARA USAR NO IPHONE
+1. Publique estes arquivos em um endereço HTTPS (por exemplo, um serviço de hospedagem estática).
+2. Abra o endereço no Safari do iPhone.
+3. Use Compartilhar > Adicionar à Tela de Início.
+4. Abra pelo ícone instalado e conceda acesso ao microfone quando solicitado.
+5. Conecte o fone Bluetooth antes de iniciar o treino.
+
+LIMITAÇÕES DESTE PRIMEIRO PROTÓTIPO
+- O reconhecimento de voz usa a API de fala do navegador quando disponível. No iPhone, a compatibilidade pode variar entre Safari e web app instalado; teste no aparelho. Os comandos são acionados por toque no botão FALAR, não por escuta permanente.
+- A voz sintetizada é roteada pelo iOS conforme a saída de áudio selecionada, mas isso precisa ser testado com o fone Bluetooth.
+- A contagem é baseada em horário real e se corrige ao voltar para a tela. iOS pode suspender uma PWA em segundo plano; não há garantia de alarme preciso com a página fechada ou suspensa. Para confiabilidade de nível nativo, será necessário um app iOS com notificações/Live Activities.
+- Os dados iniciais de exercícios são uma base editável derivada dos registros disponíveis; confirme cargas, ordem e descansos antes de usar como prescrição.
+- Neste protótipo, os dados do treino são embutidos no código; a edição visual dos exercícios e persistência completa do histórico serão etapas seguintes.
